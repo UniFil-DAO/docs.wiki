@@ -8,12 +8,14 @@ The Participation layer is for users to participate in different mining services
 1. A cross-chain bridge built between FIL and xFIL
 2. A smart contract called "Sparkle" for locking xFIL to take part in mining services
 
-The Service layer maintains mining services from different service providers. These providers are selected by the UniFil DAO through voting. The Reward layer is for users to claim their mining rewards. It has 2 modules:
+The Service layer maintains mining services from different service providers. These providers are selected by the UniFil DAO through voting.
+
+The Reward layer is for users to claim their mining rewards. It has 2 modules:
 
 1. A reward calculation module
 2. A token withdrawal module
 
-Overall, users only need to use their Ethereum addresses to take part in the Filecoin mining services without providing any personal information.
+Overall, users only need to use their Ethereum addresses to take part in the Filecoin mining services provided by UniFil, without providing any personal information.
 
 The specifications of these modules are listed as follows:
 
