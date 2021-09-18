@@ -20,6 +20,6 @@ Overall, users only need to use their Ethereum addresses to take part in the Fil
 The specifications of these modules are listed as follows:
 
 * xFIL: Bridging Filecoin to the DeFi world
-* Mining contract
-* Reward settlement
-* Token withdrawal
+* [Mining Contract](https://github.com/UniFil-DAO/UniFil-Contracts/blob/main/contracts/Mining.sol)
+* Reward Settlement
+* Token Withdrawal
